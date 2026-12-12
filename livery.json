@@ -1026,6 +1026,20 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b738/skymark_skyteam.png"
         ]
+      },
+      {
+        "name": "Nordstar (Old design)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "ru",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b738/NordStar_Old.png"
+        ]
       }
     ],
     "labels": {
@@ -1393,6 +1407,33 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a346/a340-600 abig.png"
         ]
+      },
+      {
+        "name": "Thai Airways",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "th",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a346/Thai_Airways.png"
+        ]
+      },
+      {
+        "name": "Thai Airways (Emblem of the King of Thailand)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "th",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a346/Thai_Airways_Emblem_.png"
+        ]
       }
     ]
   },
@@ -1559,6 +1600,19 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a321neo/D-AZAN.jpg"
         ]
+      },
+      {
+        "name": "Air Astana",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "kz",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a321neo/Air_Astana.png"
+        ]
       }
     ]
   },
@@ -1620,6 +1674,46 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b737max8/7T-VLQ.png"
         ]
+      },
+      {
+        "name": "American Airlines (100 years & FIFA 2026 logos)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b737max8/American_airlines_100_FIFA_2026.png"
+        ]
+      },
+      {
+        "name": "Southwest Airlines (N8764Q)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b737max8/Southwest_N8764Q.png"
+        ]
+      },
+      {
+        "name": "Southwest Airlines",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b737max8/Southwest.png"
+        ]
       }
     ]
   },
@@ -1655,6 +1749,245 @@
         "texture": [
           "/models/aircraft/premium/777_300/specular_0.jpg",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/SWISS.jpg"
+        ]
+      },
+      {
+        "name": "Aeroflot",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "ru",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/aeroflot.png"
+        ]
+      },
+      {
+        "name": "Aeroflot (VP-BPG)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "ru",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/aeroflot_VP-BPG.png"
+        ]
+      },
+      {
+        "name": "Aeroflot (100 years anniversary)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "ru",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/aeroflot_100_years.png"
+        ]
+      },
+      {
+        "name": "Aeroflot (100 years of Russian aviation)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "ru",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/aeroflot__100_years_of_Russian_aviation.png"
+        ]
+      },
+      {
+        "name": "Aeroflot (Skyteam livery)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "ru",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/aeroflot_SKYTEAM.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Airbus a320-214",
+    "id": "3534",
+    "labels": {
+      "Texture": [
+        0
+      ]
+    },
+    "index": [
+      0
+    ],
+    "parts": [
+      0
+    ],
+    "liveries": [
+      {
+        "name": "Shenzhen Airlines (No engines logo)",
+        "author": "CP8888",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320-214/Shenzhen_Airlines_B-9939.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Boeing b777f-200F",
+    "id": "4402",
+    "labels": {
+      "Metallic Roughness shader": [
+        0
+      ],
+      "Texture": [
+        1
+      ]
+    },
+    "index": [
+      0
+    ],
+    "parts": [
+      0
+    ],
+    "liveries": [
+      {
+        "name": "Qatar Cargo (Aerospace Delivered livery)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "qa",
+        "texture": [
+          "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/boeing_b777-200f/shaders/original.webp",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/777f/A6-BTL.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Dash 8 Q400",
+    "id": "247",
+    "labels": {
+      "Texture": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "index": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "parts": [
+      0,
+      12,
+      20,
+      21
+    ],
+    "liveries": [
+      {
+        "name": "Qantas (Bluley design)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "at",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/dash8/Qantaslink_Bluey.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/dash8/Qantaslink_Bluey.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/dash8/Qantaslink_Bluey.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/dash8/Qantaslink_Bluey.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Boeing b767-300er",
+    "id": "237",
+    "labels": {
+      "Texture": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "index": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "parts": [
+      0,
+      23,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      36
+    ],
+    "liveries": [
+      {
+        "name": "Japan Airlines (2002-2011 design)",
+        "author": "kopinokami222",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "jp",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/JAL_Arc.png"
         ]
       }
     ]

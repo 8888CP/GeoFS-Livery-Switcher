@@ -271,6 +271,13 @@
     "emoji": "🇲🇹"
   },
   {
+    "id": "qa",
+    "name": "Qatar",
+    "code": "qa",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/qa.svg",
+    "emoji": "🇶🇦"
+  },
+  {
     "id": "other",
     "name": "Other / Intl"
   }
