@@ -410,7 +410,7 @@
         ]
       },
       {
-        "name": "Discover Airlines (New design)",
+        "name": "Discover Airlines (new design)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -419,8 +419,8 @@
         ],
         "country": "de",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/DiscoverNew.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/DiscoverNew.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Discovernew.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Discovernew.png"
         ]
       },
       {
@@ -553,7 +553,7 @@
         ]
       },
       {
-        "name": "SAS (Old design V1)",
+        "name": "SAS (old design V1)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -562,12 +562,12 @@
         ],
         "country": "dk, no, se",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_Old1.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_Old1.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_old1.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_old1.png"
         ]
       },
       {
-        "name": "SAS (Old design V2)",
+        "name": "SAS (old design V2)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -576,12 +576,12 @@
         ],
         "country": "dk, no, se",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_Old2.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_Old2.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_old2.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_old2.png"
         ]
       },
       {
-        "name": "SAS (New design)",
+        "name": "SAS (new design)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -590,8 +590,8 @@
         ],
         "country": "dk, no, se",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_New.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_New.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_new.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/SAS_new.png"
         ]
       },
       {
@@ -640,7 +640,7 @@
         ]
       },
       {
-        "name": "Air Canada (New design)",
+        "name": "Air Canada (new design)",
         "author": "Yicha",
         "type": "real",
         "tags": [
@@ -649,12 +649,12 @@
         ],
         "country": "ca",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/AirCanada_New.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/AirCanada_New.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/AirCanada_new.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/AirCanada_new.png"
         ]
       },
       {
-        "name": "Airbus house livery (New design)",
+        "name": "Airbus house livery (new design)",
         "author": "Yicha",
         "type": "real",
         "tags": [
@@ -663,8 +663,8 @@
         ],
         "country": "de",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/airbusNew.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/airbusNew.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/airbusnew.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/airbusnew.png"
         ]
       },
       {
@@ -913,7 +913,7 @@
         ]
       },
       {
-        "name": "Aer Lingus (Old design)",
+        "name": "Aer Lingus (old design)",
         "author": "Nicky",
         "type": "real",
         "tags": [
@@ -928,7 +928,7 @@
         ]
       },
       {
-        "name": "Air Europa (Old design - ex SkyMark)",
+        "name": "Air Europa (old design - ex SkyMark)",
         "author": "kopinokami222 & Nicky",
         "type": "real",
         "tags": [
@@ -937,8 +937,8 @@
         ],
         "country": "es",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/skymark_Air_europa_Old.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/skymark_Air_europa_Old.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/skymark_Air_europa_old.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/skymark_Air_europa_old.png"
         ]
       },
       {
@@ -957,7 +957,7 @@
         ]
       },
       {
-        "name": "Brussels Airlines (Old design V1)",
+        "name": "Brussels Airlines (old design V1)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -966,12 +966,12 @@
         ],
         "country": "be",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_Old_V1.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_Old_V1.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_old_V1.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_old_V1.png"
         ]
       },
       {
-        "name": "Brussels Airlines (Old design V2)",
+        "name": "Brussels Airlines (old design V2)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -980,12 +980,12 @@
         ],
         "country": "be",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_Old_V2.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_Old_V2.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_old_V2.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_old_V2.png"
         ]
       },
       {
-        "name": "Brussels Airlines (Old White design)",
+        "name": "Brussels Airlines (old White design)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -994,8 +994,8 @@
         ],
         "country": "be",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_Old_White.png",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_Old_White.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_old_White.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Brussels_airlines_old_White.png"
         ]
       },
       {
@@ -1034,7 +1034,7 @@
     "id": "3054",
     "liveries": [
       {
-        "name": "Helios Airways (New design, no logos)",
+        "name": "Helios Airways (new design, no logos)",
         "author": "CP8888",
         "type": "real",
         "tags": [
@@ -1114,7 +1114,7 @@
         ]
       },
       {
-        "name": "Nordstar (Old design)",
+        "name": "Nordstar (old design)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -1124,7 +1124,7 @@
         ],
         "country": "ru",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b738/NordStar_Old.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b738/NordStar_old.png"
         ]
       },
       {
@@ -1155,7 +1155,7 @@
         ]
       },
       {
-        "name": "ANA (New design)",
+        "name": "ANA (new design)",
         "author": "kopinokami222",
         "type": "real",
         "tags": [
@@ -1164,7 +1164,7 @@
         ],
         "country": "jp",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b738/ANA_New.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b738/ANA_new.png"
         ]
       },
       {
@@ -1306,7 +1306,7 @@
         "country": "ae",
         "texture": [
           "/models/aircraft/premium/a350/specular.jpg",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a359/emiratesNew_design.jpg"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a359/emiratesnew_design.jpg"
         ]
       }
     ]
@@ -1391,7 +1391,7 @@
         ]
       },
       {
-        "name": "JAL Express (Old design)",
+        "name": "JAL Express (old design)",
         "author": "kopinokami222",
         "type": "real",
         "tags": [
@@ -1683,7 +1683,7 @@
     ],
     "liveries": [
       {
-        "name": "Asiana Airlines (Old design)",
+        "name": "Asiana Airlines (old design)",
         "author": "A 5APU",
         "type": "real",
         "tags": [
@@ -1693,7 +1693,7 @@
         "country": "kr",
         "texture": [
           "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/boeing_b777-200er/shaders/original.webp",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b772ER/772 asiana Old.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b772ER/772 asiana old.png"
         ]
       }
     ]
@@ -1771,7 +1771,7 @@
         ]
       },
       {
-        "name": "Lufthansa (New design)",
+        "name": "Lufthansa (new design)",
         "author": "CP8888",
         "type": "real",
         "tags": [
@@ -1780,7 +1780,7 @@
         ],
         "country": "de",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b789/lufthansa_New.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b789/lufthansa_new.png"
         ]
       },
       {
@@ -2209,7 +2209,7 @@
         ]
       },
       {
-        "name": "Air Canada (New design)",
+        "name": "Air Canada (new design)",
         "author": "Yicha",
         "type": "real",
         "tags": [
@@ -2223,7 +2223,7 @@
         ]
       },
       {
-        "name": "Emirates (New design)",
+        "name": "Emirates (new design)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -2233,7 +2233,7 @@
         "country": "ae",
         "texture": [
           "/models/aircraft/premium/777_300/specular_0.jpg",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/emiratesNew.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b777w/emiratesnew.png"
         ]
       }
     ]
@@ -2572,7 +2572,7 @@
     ],
     "liveries": [
       {
-        "name": "Qantas (Old design)",
+        "name": "Qantas (old design)",
         "author": "Ivan_Dmitriev",
         "type": "real",
         "tags": [
@@ -2583,7 +2583,7 @@
         "texture": [
           "/models/aircraft/premium/a380/normal.jpg",
           "/models/aircraft/premium/a380/specular.jpg",
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a380/Qantas_Old.png"
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a380/Qantas_old.png"
         ]
       }
     ]
