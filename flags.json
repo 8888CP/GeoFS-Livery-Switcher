@@ -278,6 +278,48 @@
     "emoji": "🇶🇦"
   },
   {
+    "id": "is",
+    "name": "Iceland",
+    "code": "is",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/is.svg",
+    "emoji": "🇮🇸"
+  },
+  {
+    "id": "be",
+    "name": "Belgium",
+    "code": "be",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/be.svg",
+    "emoji": "🇧🇪"
+  },
+  {
+    "id": "do",
+    "name": "Dominican Republic",
+    "code": "do",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/do.svg",
+    "emoji": "🇩🇴"
+  },
+  {
+    "id": "mn",
+    "name": "Mongolia",
+    "code": "mn",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/mn.svg",
+    "emoji": "🇲🇳"
+  },
+  {
+    "id": "cl",
+    "name": "Chile",
+    "code": "cl",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/cl.svg",
+    "emoji": "🇨🇱"
+  },
+  {
+    "id": "co",
+    "name": "Colombia",
+    "code": "co",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/co.svg",
+    "emoji": "🇨🇴"
+  },
+  {
     "id": "other",
     "name": "Other / Intl"
   }

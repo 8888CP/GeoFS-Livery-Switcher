@@ -1012,6 +1012,21 @@
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/HL8501.png",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/HL8501.png"
         ]
+      },
+      {
+        "name": "Qantas (1984 livery design)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "au",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Qantas1984.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a333/Qantas1984.png"
+        ]
       }
     ],
     "labels": {
@@ -1545,7 +1560,25 @@
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/atr42/Winnair.png",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/atr42/Winnair.png",
           "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/ATR_42-600/shaders/ATR42_Normal.webp",
-          "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/ATR_42-600/shaders/ATR42_Metallic.webp"
+          "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/ATR_42-600/shaders/freighter42_Metallic.webp"
+        ]
+      },
+      {
+        "name": "Hunnu Air",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "mn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/atr42/HunnuAir.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/atr42/HunnuAir.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/atr42/HunnuAir.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/atr42/HunnuAir.png",
+          "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/ATR_42-600/shaders/ATR42_Normal.webp",
+          "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/refs/heads/main/liveries/ATR_42-600/shaders/freighter42_Metallic.webp"
         ]
       }
     ]
@@ -1975,6 +2008,19 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320-232/GlobalX_N507VL.png"
         ]
+      },
+      {
+        "name": "Thai airways v2",
+        "author": "kopinokami222",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "th",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320-232/thai.png"
+        ]
       }
     ]
   },
@@ -2363,6 +2409,19 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320-214/GlobalX_ex_alaska.png"
         ]
+      },
+      {
+        "name": "AirAsia (PK-AXC)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "id",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320-214/Air_Asia.png"
+        ]
       }
     ]
   },
@@ -2542,6 +2601,111 @@
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Boeing_767-300ER_bmi_star_alliance.png",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Boeing_767-300ER_bmi_star_alliance.png",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Boeing_767-300ER_bmi_star_alliance.png"
+        ]
+      },
+      {
+        "name": "Air Emu (From Grand Theft Auto VI)",
+        "author": "Nicky",
+        "type": "virtual",
+        "tags": [
+          "virtual",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Air_Emu.png"
+        ]
+      },
+      {
+        "name": "FlyUS (From Grand Theft Auto VI)",
+        "author": "Nicky",
+        "type": "virtual",
+        "tags": [
+          "virtual",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Flyus.png"
+        ]
+      },
+      {
+        "name": "FlamingO Air (From Grand Theft Auto VI)",
+        "author": "Nicky",
+        "type": "virtual",
+        "tags": [
+          "virtual",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/flaminGO.png"
+        ]
+      },
+      {
+        "name": "GoPostal (From Grand Theft Auto VI)",
+        "author": "Nicky",
+        "type": "virtual",
+        "tags": [
+          "virtual",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/Go_Postal.png"
+        ]
+      },
+      {
+        "name": "DTH (From Grand Theft Auto VI)",
+        "author": "Nicky",
+        "type": "virtual",
+        "tags": [
+          "virtual",
+          "pax"
+        ],
+        "country": "us",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png",
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b763/DTH.png"
         ]
       }
     ]
@@ -2793,6 +2957,191 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/b744/Air_China.png",
           "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b747-400/wing/original.webp"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Tupolev Tu-204",
+    "id": "242",
+    "labels": {
+      "Texture": [
+        0
+      ]
+    },
+    "index": [
+      2
+    ],
+    "parts": [
+      0
+    ],
+    "liveries": [
+      {
+        "name": "Red Wings (Basic design)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "ru",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/tu204/RedWings_Basic_design.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Ilyushin IL-96-300",
+    "id": "2951",
+    "labels": {
+      "Texture": [
+        0
+      ]
+    },
+    "index": [
+      0
+    ],
+    "parts": [
+      0
+    ],
+    "liveries": [
+      {
+        "name": "Russian Government",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "ru",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/il96-300/Rossiya_Airforce.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Airbus a350-1000",
+    "id": "2973",
+    "labels": {
+      "Texture": [
+        0
+      ]
+    },
+    "index": [
+      0
+    ],
+    "parts": [
+      0
+    ],
+    "liveries": [
+      {
+        "name": "A350F (Unpainted)",
+        "author": "Ivan_Dmitriev",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "fr",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a35k/F-WCGO.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Airbus a320neo",
+    "id": "33",
+    "labels": {
+      "Texture": [
+        0
+      ]
+    },
+    "index": [
+      0,
+      1,
+      5,
+      8,
+      11,
+      12,
+      15,
+      20,
+      32,
+      33,
+      35,
+      66,
+      71
+    ],
+    "parts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "liveries": [
+      {
+        "name": "Airbus House livery",
+        "author": "Yicha",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "fr",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/A32N.png"
+        ]
+      },
+      {
+        "name": "Avianca",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "co",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/avianca.png"
+        ]
+      },
+      {
+        "name": "Viva (Leased from SKY)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cl",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/A32N_VIV_1.png"
+        ]
+      },
+      {
+        "name": "Viva (Leased from SKY - With Mask)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cl",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/A32N_SKY.png"
         ]
       }
     ]
