@@ -73,10 +73,9 @@ def build_embeds(changes, all_data):
     Build a list of embeds:
       [0]    Livery update (title)
       [1..n] one per aircraft
-      [n+1]  Total: X newly added / Y available
+      [n+1]  Total count (bold number)
     """
-    total_available = sum(len(ac.get('liveries', [])) for ac in all_data)
-    total_added     = sum(len(ch['added']) for ch in changes)
+    total_added = sum(len(ch['added']) for ch in changes)
 
     COLOR = 0x2b2d31   # same dark gray for every embed
 
@@ -89,8 +88,6 @@ def build_embeds(changes, all_data):
         lines = []
         for item in ch['added']:
             lines.append(f"{item['name']} *by: {item['author']}*")
-        lines.append('')
-        lines.append(f"`{len(ch['added'])} newly added / {ch['total']} available`")
 
         embeds.append({
             'title'       : ch['aircraft'],
@@ -98,9 +95,9 @@ def build_embeds(changes, all_data):
             'color'       : COLOR,
         })
 
-    # Last embed: totals
+    # Last embed: total number of newly added liveries only
     embeds.append({
-        'description' : f"**Total**: `{total_added}` newly added / `{total_available}` available",
+        'description' : f"**{total_added}**",
         'color'       : COLOR,
     })
 
