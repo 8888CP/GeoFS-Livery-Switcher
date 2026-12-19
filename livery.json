@@ -3143,6 +3143,88 @@
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/A32N_SKY.png"
         ]
+      },
+      {
+        "name": "Viva Air Colombia (Go Pink! Livery - White nose)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cl",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Viva_go_pink_white_nose.png"
+        ]
+      },
+      {
+        "name": "Viva Air Colombia (Go Pink! Livery)",
+        "author": "Nicky",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cl",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Viva_go_pink.png"
+        ]
+      },
+      {
+        "name": "Juneyao Air",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Juneyao.png"
+        ]
+      },
+      {
+        "name": "Juneyao Air (20th Anniversary livery)",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Juneyao_20.png"
+        ]
+      },
+      {
+        "name": "Sichuan Airlines",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Sichuan.png"
+        ]
+      },
+      {
+        "name": "Sichuan Airlines (40th Anniversary livery)",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Sichuan_40.png"
+        ]
       }
     ]
   }
