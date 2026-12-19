@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         GeoFS Livery Switcher
 // @namespace    https://www.geo-fs.com/
-// @version      1.9
-// @description  Aircraft-aware livery browser for GeoFS, with country filter. Press your hotkey to toggle (default W). Hotkey is saved permanently.
+// @version      1.9.1
+// @description  Aircraft-aware livery browser for GeoFS, with country filter. Press your hotkey to toggle (default W). Hotkey is saved permanently. JSON/textures auto-fallback across CDN mirrors.
 // @author       CP8888
 // @match        https://www.geo-fs.com/geofs.php*
 // @match        https://geo-fs.com/geofs.php*
@@ -27,9 +27,39 @@
   };
 
   /* ============================================================
+   *  v1.9.1 — 数据源多镜像容灾
+   *
+   *  问题：raw.githubusercontent.com 在部分网络（国内普通宽带、
+   *  公司/校园网）会被 DNS 污染或连接重置，fetch 直接抛
+   *  "Failed to fetch"，涂装列表空。
+   *
+   *  方案：
+   *  1) JSON / flags —— 依次尝试多个镜像，任一成功即用。
+   *  2) 贴图 —— raw.githubusercontent.com 的图片在同网络下同样
+   *     不可达，因此选出一个可达镜像后统一重写贴图 URL。
+   *
+   *  镜像顺序说明（实测）：
+   *  - raw                    实时、无缓存；可达时优先
+   *  - fastly.jsdelivr.net     JSON 快（~0.7s），但大贴图会超时
+   *  - gcore.jsdelivr.net      JSON / 大贴图都可达（贴图 ~2.8s）
+   *  - cdn.jsdelivr.net        备用
+   *  贴图顺序把 gcore 放在 fastly 前面，就是绕开大贴图超时。
+   * ============================================================ */
+  const MIRRORS = {
+    json   : ['raw.githubusercontent.com', 'fastly.jsdelivr.net', 'gcore.jsdelivr.net', 'cdn.jsdelivr.net'],
+    texture: ['raw.githubusercontent.com', 'gcore.jsdelivr.net', 'fastly.jsdelivr.net', 'cdn.jsdelivr.net']
+  };
+
+  const RAW_RE = /^https:\/\/raw\.githubusercontent\.com\/([^/]+)\/([^/]+)\/(?:refs\/heads\/)?([^/]+)\/(.*)$/i;
+
+  function toMirrorUrl(u, host) {
+    return String(u).replace(RAW_RE, (m, owner, repo, branch, path) =>
+      'https://' + host + '/gh/' + owner + '/' + repo + '@' + branch + '/' + path);
+  }
+  function isRawUrl(u) { return RAW_RE.test(u || ''); }
+
+  /* ============================================================
    *  自定义热键持久化
-   *  存在 localStorage（站点级，刷新/重开仍保留），
-   *  除非点「重置」清掉，否则永远记住用户绑定过的按键。
    * ============================================================ */
   const STORAGE_KEY = 'gfl_toggle_key_v1';
   try {
@@ -49,10 +79,7 @@
   const TYPE_MAP = Object.fromEntries(TYPES.map(t => [t.id, t.name]));
 
   /* ============================================================
-   *  国家分类 + 国旗
-   *  数据全部来自 flags.json（运行时拉取），脚本里不再写死。
-   *  flag 使用 flagcdn.com 的国旗图片（跨平台稳定显示），
-   *  emoji 作为图片加载失败时的回退。
+   *  国家分类 + 国旗（数据全部来自 flags.json）
    * ============================================================ */
   let COUNTRIES = [];
   const COUNTRY_MAP = {};
@@ -74,7 +101,7 @@
   const state = {
     groups: [], data: [], query: '', type: 'all', country: 'all',
     open: !CONFIG.startHidden,
-    currentAcId: null, lastError: ''
+    currentAcId: null, lastError: '', jsonHost: '', textureHost: ''
   };
 
   const LOG = (...a) => console.log('%c[GLS]', 'color:#58a6ff;font-weight:bold', ...a);
@@ -93,9 +120,19 @@
     return (k.length === 1) ? k.toUpperCase() : k;
   }
 
+  /* ============================================================
+   *  resolveUrl —— 贴图 URL 处理
+   *  raw.githubusercontent.com 的图片若判定不可达，统一重写到
+   *  已选出的贴图镜像；其它来源（data/blob/discord/imgbb）原样返回。
+   * ============================================================ */
   function resolveUrl(u, base) {
     if (!u) return '';
-    if (/^(https?:)?\/\//i.test(u) || u.startsWith('data:') || u.startsWith('blob:')) return u;
+    if (/^(https?:)?\/\//i.test(u) || u.startsWith('data:') || u.startsWith('blob:')) {
+      if (isRawUrl(u) && state.textureHost && state.textureHost !== 'raw.githubusercontent.com') {
+        return toMirrorUrl(u, state.textureHost);
+      }
+      return u;
+    }
     try { return new URL(u, base || CONFIG.jsonUrl).href; } catch (e) { return u; }
   }
 
@@ -149,14 +186,100 @@
     return null;
   }
 
+  /* ============================================================
+   *  fetchWithTimeout —— 防止单个镜像卡死
+   * ============================================================ */
+  function fetchWithTimeout(url, ms) {
+    const ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    const opts = { cache: 'no-cache', mode: 'cors' };
+    let timer = null;
+    if (ctrl) {
+      opts.signal = ctrl.signal;
+      timer = setTimeout(() => ctrl.abort(), ms);
+    }
+    return fetch(url, opts).finally(() => { if (timer) clearTimeout(timer); });
+  }
+
+  /* ============================================================
+   *  fetchJson —— 多镜像顺序回退（JSON / flags）
+   * ============================================================ */
   async function fetchJson(url) {
-    const bust = url + (url.includes('?') ? '&' : '?') + 't=' + Date.now();
-    LOG('Requesting JSON:', bust);
-    const r = await fetch(bust, { cache: 'no-cache', mode: 'cors' });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const text = await r.text();
-    LOG('Response length:', text.length);
-    return JSON.parse(text);
+    const hosts = MIRRORS.json;
+    let lastErr = null;
+
+    for (const host of hosts) {
+      const target = isRawUrl(url) ? toMirrorUrl(url, host) : url;
+      const bust = target + (target.includes('?') ? '&' : '?') + 't=' + Date.now();
+      try {
+        LOG('Requesting JSON from ' + host + ':', bust);
+        const r = await fetchWithTimeout(bust, 8000);
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const text = await r.text();
+        LOG('Response length:', text.length, 'from', host);
+        state.jsonHost = host;
+        return JSON.parse(text);
+      } catch (err) {
+        lastErr = err;
+        ERR('JSON source failed (' + host + '):', (err && err.name === 'AbortError') ? 'timeout' : (err.message || err));
+      }
+    }
+    throw lastErr || new Error('All sources failed');
+  }
+
+  /* ============================================================
+   *  贴图镜像探测 —— 并发 + 优先级延迟，谁先加载成功用谁
+   *  只对 raw.githubusercontent.com 的贴图做一次探测并缓存结果。
+   * ============================================================ */
+  function probeImage(url, timeoutMs) {
+    return new Promise(resolve => {
+      const img = new Image();
+      let done = false;
+      const fin = ok => { if (!done) { done = true; img.onload = img.onerror = null; resolve(ok); } };
+      img.onload  = () => fin(true);
+      img.onerror = () => fin(false);
+      setTimeout(() => fin(false), timeoutMs || 12000);
+      img.src = url;
+    });
+  }
+
+  let _textureProbePromise = null;
+
+  function ensureTextureHost(sampleUrl) {
+    if (state.textureHost) return Promise.resolve(state.textureHost);
+    if (_textureProbePromise) return _textureProbePromise;
+
+    _textureProbePromise = new Promise(resolve => {
+      const hosts = MIRRORS.texture;
+      let settled = false;
+      const pending = [];
+      const timers = [];
+
+      const finish = host => {
+        if (settled) return;
+        settled = true;
+        timers.forEach(clearTimeout);
+        pending.forEach(im => { try { im.src = ''; } catch (_) {} });
+        state.textureHost = host || 'raw.githubusercontent.com';
+        LOG('Texture host selected:', state.textureHost);
+        resolve(state.textureHost);
+      };
+
+      hosts.forEach((host, i) => {
+        timers.push(setTimeout(() => {
+          if (settled) return;
+          const u = toMirrorUrl(sampleUrl, host);
+          const img = new Image();
+          pending.push(img);
+          img.onload  = () => finish(host);
+          img.onerror = () => {};
+          img.src = u;
+        }, i * 1200));
+      });
+
+      timers.push(setTimeout(() => finish(null), 16000));
+    });
+
+    return _textureProbePromise;
   }
 
   function findCurrentGroup(groups) {
@@ -214,10 +337,6 @@
     return out;
   }
 
-  /* ============================================================
-   *  优化点 1：缓存 3D 模型数组
-   *  每次换飞机（或模型结构变化）只重新计算一次
-   * ============================================================ */
   let _cachedDef = null;
   let _cachedModels = null;
 
@@ -228,7 +347,6 @@
     const def = inst.definition || inst.setup;
     if (!def || !def.parts) return null;
 
-    // 如果 definition 对象没变，直接用缓存
     if (_cachedDef === def && _cachedModels) return _cachedModels;
 
     const models = [];
@@ -251,10 +369,6 @@
     _cachedModels = null;
   }
 
-  /* ============================================================
-   *  优化点 2：统一的贴图应用函数
-   *  提前确定 API 调用路径，避免每次循环重复判断
-   * ============================================================ */
   function makeApplier() {
     const g = W.geofs;
     if (!g) return null;
@@ -311,9 +425,6 @@
     LOG(`Test applied to slots [${slots}] in ${dt}ms — ${applied} call(s)`);
   }
 
-  /* ============================================================
-   *  优化点 3：预创建 <input type="file">
-   * ============================================================ */
   const _fileInput = document.createElement('input');
   _fileInput.type = 'file';
   _fileInput.accept = 'image/*';
@@ -333,13 +444,9 @@
       return;
     }
 
-    // 用 Blob URL —— 跳过 base64 编码
     const blobUrl = URL.createObjectURL(f);
     applyTestTexture(blobUrl, _currentSlots);
-
-    // 30 秒后释放（足够 Cesium 加载完）
     setTimeout(() => URL.revokeObjectURL(blobUrl), 30000);
-
     _currentSlots = null;
   });
 
@@ -480,7 +587,7 @@
       function applyFromUrl() {
         const url = (urlInput.value || '').trim();
         if (!url) { toast('Enter an image URL first'); return; }
-        applyTestTexture(url, row.slots);
+        applyTestTexture(resolveUrl(url), row.slots);
         LOG('Applied URL to slots [' + row.slots + ']:', url);
       }
       applyBtn.addEventListener('click', applyFromUrl);
@@ -522,9 +629,6 @@
     openModal();
   });
 
-  /* ============================================================
-   *  新增：通用下拉框工厂（类型 / 国家）
-   * ============================================================ */
   function flagHtml(o) {
     if (o.flag) {
       return '<img class="gfl-flag" src="' + esc(o.flag) + '" alt="' + esc(o.code || o.id) +
@@ -622,14 +726,6 @@
     if (countrySel) countrySel.refreshOptions();
   }
 
-  /* ============================================================
-   *  新增：输入时按键不干扰游戏
-   *  1) 搜索框自身的 keydown/keypress/keyup 在捕获阶段就停止冒泡，
-   *     阻止 GeoFS 的冒泡阶段键盘监听收到按键。
-   *  2) 在 window 捕获阶段加一层守卫：只要焦点落在我们的输入框内，
-   *     直接 stopImmediatePropagation，连 GeoFS 的捕获阶段监听也拦下。
-   *  （注意：只拦截传播，不 preventDefault，所以输入/中文输入法正常。）
-   * ============================================================ */
   function blockGameKeys(el) {
     if (!el) return;
     ['keydown', 'keypress', 'keyup'].forEach(type => {
@@ -640,13 +736,9 @@
   blockGameKeys(keyInput);
 
   window.addEventListener('keydown', e => {
-    // 打字时拦截按键避免打扰游戏；但放行 Enter，
-    // 让输入框内「回车应用」的自定义 handler 能正常触发。
     if (isTyping() && e.key !== 'Enter') e.stopImmediatePropagation();
   }, true);
 
-  /* 在捕获阶段统一处理 Test Livery 输入框的回车，
-   * 确保即使 GeoFS 接管了键盘，回车也能先于它触发应用。 */
   window.addEventListener('keydown', e => {
     const el = document.activeElement;
     if (!el || !el.classList || !el.classList.contains('gfl-slot-url')) return;
@@ -660,13 +752,10 @@
     if (!row) return;
     const url = (el.value || '').trim();
     if (!url) { toast('Enter an image URL first'); return; }
-    applyTestTexture(url, row.slots);
+    applyTestTexture(resolveUrl(url), row.slots);
     LOG('Applied URL to slots [' + row.slots + ']:', url);
   }, true);
 
-  /* ============================================================
-   *  新增：自定义热键 —— 输入框绑定 / 重置，写入 localStorage
-   * ============================================================ */
   function updateKeyHint() {
     const el = document.getElementById('gfl-key-hint');
     if (el) el.textContent = keyDisplayName(CONFIG.toggleKey);
@@ -707,7 +796,7 @@
     if (e.key === 'Enter') { e.preventDefault(); doBindKey(); }
   });
 
-  /* ---------- CSS ---------- */
+  /* ---------- CSS (unchanged from 1.9) ---------- */
   const CSS = `
   .gfl-panel{position:fixed;top:70px;left:24px;width:360px;height:auto;max-height:min(82vh,720px);display:flex;flex-direction:column;border-radius:18px;z-index:2147483000;color:#e6edf8;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:1.45;background:linear-gradient(180deg,rgba(20,26,42,.90) 0%,rgba(11,15,24,.94) 100%);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid rgba(255,255,255,.09);box-shadow:0 28px 70px -14px rgba(0,0,0,.85),0 0 0 1px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.07);transition:opacity .24s ease,transform .24s cubic-bezier(.2,.85,.3,1),visibility .24s;transform-origin:top left;--gfl-mx:50%;--gfl-my:0%;overflow:hidden;user-select:none;-webkit-user-select:none}
   .gfl-panel.gfl-hidden{opacity:0;visibility:hidden;pointer-events:none;transform:scale(.93) translateY(-10px)}
@@ -923,9 +1012,6 @@
     if (f.query) {
       const q = f.query.trim().toLowerCase();
       if (q) {
-        // 只匹配卡片上可见的内容：涂装名 + 作者。
-        // 不包含国家/类型/标签等隐藏字段（它们已有独立筛选框），
-        // 否则会出现「名字里明明没有该字母却被搜出来」的困惑。
         const hay = [item.name, item.author]
           .filter(Boolean).join(' ').toLowerCase();
         if (!hay.includes(q)) return false;
@@ -999,7 +1085,7 @@
     return el;
   }
 
-  function applyLivery(livery, cardEl) {
+  async function applyLivery(livery, cardEl) {
     const inst = getAircraftInstance();
     if (!inst) return;
 
@@ -1048,10 +1134,24 @@
       items.push({ url: resolveUrl(texRaw), index: idx, part });
     }
 
-    const valid = items.filter(it => it.url && it.index != null);
+    let valid = items.filter(it => it.url && it.index != null);
     if (!valid.length) return;
 
-    LOG(`Applying "${livery.name}" — ${valid.length} item(s)`);
+    // 若贴图来自 raw.githubusercontent.com，先确保已选出可达镜像并重写 URL。
+    const rawItems = valid.filter(it => isRawUrl(it.url));
+    if (rawItems.length && (!state.textureHost || state.textureHost === 'raw.githubusercontent.com')) {
+      if (cardEl) cardEl.classList.add('gfl-loading');
+      await ensureTextureHost(rawItems[0].url);
+      valid = items.map(it => ({
+        ...it,
+        url: isRawUrl(it.url) && state.textureHost !== 'raw.githubusercontent.com'
+          ? toMirrorUrl(it.url, state.textureHost)
+          : it.url
+      })).filter(it => it.url && it.index != null);
+      if (cardEl) cardEl.classList.remove('gfl-loading');
+    }
+
+    LOG(`Applying "${livery.name}" — ${valid.length} item(s), texture host: ${state.textureHost || 'raw'}`);
 
     if (cardEl) cardEl.classList.add('gfl-loading');
 
@@ -1103,6 +1203,8 @@
       console.log('current group:', findCurrentGroup(state.groups));
       console.log('cached models:', getCachedModels());
       console.log('hotkey:', CONFIG.toggleKey);
+      console.log('json host:', state.jsonHost);
+      console.log('texture host:', state.textureHost);
       console.log('-----------------------------------');
     }
   };
@@ -1138,7 +1240,7 @@
       const json = await fetchJson(CONFIG.jsonUrl);
       groups = Array.isArray(json) ? json : (json.aircraft || []);
       if (!groups.length) throw new Error('JSON was empty');
-      LOG('Loaded', groups.length, 'aircraft group(s)');
+      LOG('Loaded', groups.length, 'aircraft group(s) via', state.jsonHost);
     } catch (err) {
       ERR('Load failed:', err);
       state.lastError = err.message || String(err);
@@ -1155,7 +1257,7 @@
   }
 
   (function init() {
-    LOG('Version 1.9');
+    LOG('Version 1.9.1 (multi-mirror)');
     LOG('Hotkey:', CONFIG.toggleKey, '(stored:', !!localStorage.getItem(STORAGE_KEY), ')');
     LOG('Current aircraft ID:', getCurrentAircraftId());
 
