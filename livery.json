@@ -3333,10 +3333,12 @@
       ]
     },
     "index": [
-      0
+      0,
+      1
     ],
     "parts": [
-      0
+      168,
+      169
     ],
     "liveries": [
       {
@@ -3350,6 +3352,7 @@
         ],
         "country": "pt",
         "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a330-202/CS-TOP.png",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a330-202/CS-TOP.png"
         ]
       }
