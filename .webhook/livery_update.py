@@ -95,9 +95,9 @@ def build_embeds(changes, all_data):
             'color'       : COLOR,
         })
 
-    # Last embed: total number of newly added liveries only
+    # Last embed: total number of newly added liveries
     embeds.append({
-        'description' : f"**{total_added}**",
+        'description' : f"**Total: {total_added}**",
         'color'       : COLOR,
     })
 
