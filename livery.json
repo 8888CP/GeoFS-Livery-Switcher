@@ -3329,16 +3329,14 @@
     "id": "6098",
     "labels": {
       "Texture": [
-        0
+        4
       ]
     },
     "index": [
-      0,
-      1
+      4
     ],
     "parts": [
-      168,
-      169
+      0
     ],
     "liveries": [
       {
@@ -3352,7 +3350,6 @@
         ],
         "country": "pt",
         "texture": [
-          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a330-202/CS-TOP.png",
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a330-202/CS-TOP.png"
         ]
       }
