@@ -3126,8 +3126,7 @@
         "type": "real",
         "tags": [
           "real",
-          "pax",
-          "special"
+          "pax"
         ],
         "country": "cl",
         "texture": [
@@ -3140,8 +3139,7 @@
         "type": "real",
         "tags": [
           "real",
-          "pax",
-          "special"
+          "pax"
         ],
         "country": "cl",
         "texture": [
@@ -3162,7 +3160,7 @@
         ]
       },
       {
-        "name": "Juneyao Air (20th Anniversary livery)",
+        "name": "Juneyao Air (20th Anniversary)",
         "author": "B-20AJ",
         "type": "real",
         "tags": [
@@ -3189,7 +3187,7 @@
         ]
       },
       {
-        "name": "Sichuan Airlines (40th Anniversary livery)",
+        "name": "Sichuan Airlines (40th Anniversary)",
         "author": "B-20AJ",
         "type": "real",
         "tags": [
@@ -3200,6 +3198,159 @@
         "country": "cn",
         "texture": [
           "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a32n/Sichuan_40.png"
+        ]
+      },
+      {
+        "name": "Air Macau",
+        "author": "CP8888",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "mo",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Air_Macau.png"
+        ]
+      },
+      {
+        "name": "Colorful Guizhou Airlines (China Moutai livery)",
+        "author": "CP8888",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/B-329J.png"
+        ]
+      },
+      {
+        "name": "SWISS (Red Nose)",
+        "author": "Yicha",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "ch",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Swiss.png"
+        ]
+      },
+      {
+        "name": "Play",
+        "author": "CP8888",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "is",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Play.png"
+        ]
+      },
+      {
+        "name": "Spring Airlines",
+        "author": "KN5290",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Spring_Airlines.png"
+        ]
+      },
+      {
+        "name": "Loong Air",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Loong.png"
+        ]
+      },
+      {
+        "name": "Juneyao Air (Fuping Dried Persimmon livery)",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Juneyao_Fuping.png"
+        ]
+      },
+      {
+        "name": "Juneyao Air (Yundu Auto livery)",
+        "author": "B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Juneyao_Yundu.png"
+        ]
+      },
+      {
+        "name": "Spring Airlines (100th for Spring Airlines livery)",
+        "author": "KN5290 & B-20AJ",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "cn",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a320n/Spring_Airlines_100th.png"
+        ]
+      }
+    ]
+  },
+  {
+    "aircraft": "Airbus A330-202",
+    "id": "6098",
+    "labels": {
+      "Texture": [
+        0
+      ]
+    },
+    "index": [
+      0
+    ],
+    "parts": [
+      0
+    ],
+    "liveries": [
+      {
+        "name": "Hi fly (No text)",
+        "author": "CP8888",
+        "type": "real",
+        "tags": [
+          "real",
+          "pax",
+          "special"
+        ],
+        "country": "pt",
+        "texture": [
+          "https://raw.githubusercontent.com/8888CP/GeoFS-Livery-Switcher/refs/heads/main/liveries/a330-202/CS-TOP.png"
         ]
       }
     ]

@@ -320,6 +320,13 @@
     "emoji": "🇨🇴"
   },
   {
+    "id": "mo",
+    "name": "Macao, China",
+    "code": "mo",
+    "flag": "https://cdn.jsdelivr.net/npm/flag-icons@7/flags/4x3/mo.svg",
+    "emoji": "🇲🇴"
+  },
+  {
     "id": "other",
     "name": "Other / Intl"
   }
